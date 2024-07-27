@@ -1,6 +1,4 @@
 
-# Setup
-
 ## Requirements
 
 We're to use commit `477b2fd091eefa07265925fde9120e18054bada7` from `2022-08-04` as a point in time to start this project.
