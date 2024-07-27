@@ -12,5 +12,7 @@ We're to use commit `477b2fd091eefa07265925fde9120e18054bada7` from `2022-08-04`
 4. Set this new repository as the new upstream repository: `git remote set-url origin git@github.com:dylu/fineract-birthday.git`
 5. Push the current state to the new repository: `git push`
 
+> Note: Optional step, but seeing as most of the existing workflows from this point in time auto-fail (and in turn, spam any connected emails with Run Failure Notices), I've gone into the settings tab and disabled all actions for the project, for the time being.  (Settings > Actions > General > Disable actions)
+
 ## Fineract Backend Server Setup
 
